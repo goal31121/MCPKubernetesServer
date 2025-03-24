@@ -298,17 +298,6 @@ Here are some common issues and their solutions when working with `mcp-kubernete
 *   If using `stdio` transport (default for `uvx` direct execution), ensure your AI client is configured to launch the `mcp-kubernetes-server` command correctly.
 *   If using `sse` or `streamable-http` transport, ensure the host and port configured in the `mcp-kubernetes-server` (e.g., `--host 0.0.0.0 --port 8000`) are reachable from where your AI client is running. Check for firewall rules or network configuration issues. Also, verify the AI client is configured with the correct URL for the server.
 
-## Contribution
-
-This project is open source, available on GitHub at [feiskyer/mcp-kubernetes-server](https://github.com/feiskyer/mcp-kubernetes-server) and licensed under the [Apache License](LICENSE).
-
-If you would like to contribute to the project, please follow these guidelines:
-
-1. Fork the repository and clone it to your local machine.
-2. Create a new branch for your changes.
-3. Make your changes and commit them with a descriptive commit message.
-4. Push your changes to your forked repository.
-5. Open a pull request to the main repository.
 
 ## LICENSE
 
